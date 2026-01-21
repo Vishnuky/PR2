@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(120deg, #FFF6E5, #F3D2A3);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Main container */
+.auth-container {
+    position: relative;
+    width: 95%;
+    max-width: 1300px;
+    height: 620px;
+    background: linear-gradient(
+        90deg,
+        #D9DEB8 0%,
+        #E6E4C9 45%,
+        #FFF6E5 100%
+    );
+    border-radius: 24px;
+    overflow: hidden;
+}
+
+/* Brand */
+.brand {
+    position: absolute;
+    top: 25px;
+    left: 40px;
+    font-size: 22px;
+    font-weight: 600;
+    color: #2C2C2C;
+}
+
+/* Left menu */
+.auth-left {
+    position: absolute;
+    left: 40px;
+    top: 170px;
+    color: #2C2C2C;
+}
+
+.auth-left h6 {
+    font-weight: 600;
+    margin-bottom: 14px;
+}
+
+.auth-left ul {
+    list-style: none;
+    padding: 0;
+}
+
+.auth-left li {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #5E5E5E;
+}
+
+/* Center model (blended) */
+.model-image {
+    position: absolute;
+    left: 50%;
+    top: 52%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+
+.model-image img {
+    height: 520px;
+    display: block;
+    -webkit-mask-image: linear-gradient(
+        to right,
+        rgba(0,0,0,1) 0%,
+        rgba(0,0,0,1) 65%,
+        rgba(0,0,0,0) 100%
+    );
+    mask-image: linear-gradient(
+        to right,
+        rgba(0,0,0,1) 0%,
+        rgba(0,0,0,1) 65%,
+        rgba(0,0,0,0) 100%
+    );
+}
+
+/* Right auth panel */
+.auth-right {
+    position: absolute;
+    right: 60px;
+    top: 140px;
+    width: 340px;
+    padding: 30px;
+    background: rgba(255, 246, 229, 0.75);
+    backdrop-filter: blur(10px);
+    border-radius: 18px;
+    z-index: 3;
+}
+
+.auth-right small {
+    font-size: 12px;
+    color: #5E5E5E;
+}
+
+.auth-right h4 {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 8px 0 22px;
+    color: #2C2C2C;
+}
+
+.auth-right input {
+    width: 100%;
+    margin-bottom: 14px;
+    padding: 11px 14px;
+    border-radius: 12px;
+    border: none;
+    background: rgba(255, 255, 255, 0.85);
+    font-size: 14px;
+}
+
+.auth-right input:focus {
+    outline: none;
+    background: #ffffff;
+}
+
+.auth-right button {
+    width: 100%;
+    padding: 11px;
+    background: #E26A4E;
+    border: none;
+    border-radius: 12px;
+    color: #fff;
+    font-weight: 500;
+    margin-top: 5px;
+}
+
+.or {
+    text-align: center;
+    margin: 14px 0;
+    font-size: 12px;
+    color: #5E5E5E;
+}
+
+.register {
+    text-align: center;
+    font-size: 13px;
+    color: #5E5E5E;
+}
+
+.register a {
+    color: #E26A4E;
+    font-weight: 500;
+    text-decoration: none;
+}
