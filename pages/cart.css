@@ -1,0 +1,103 @@
+/* RESET & LAYOUT */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: #fff6e5;
+  font-family: 'Poppins', sans-serif;
+  color: #2f2f2f;
+}
+
+.page-wrapper {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* NAVBAR */
+.cart-navbar {
+  background:  #9caf5f;
+  color: #fff;
+}
+
+.cart-search {
+  max-width: 420px;
+  border-radius: 4px;
+}
+
+/* BOXES */
+.cart-box,
+.summary-box {
+  background: #fff;
+  border-radius: 6px;
+  padding: 20px;
+  border: 1px solid #e5e0d8;
+}
+
+/* CART ITEMS */
+.cart-item {
+  border-bottom: 1px solid #e5e0d8;
+  padding: 15px 0;
+}
+
+.cart-item:last-child {
+  border-bottom: none;
+}
+
+.item-img {
+  width: 70px;
+  border-radius: 4px;
+}
+
+/* QUANTITY */
+.qty-control {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.qty-control button {
+  border: 1px solid #e5e0d8;
+  background: transparent;
+  width: 28px;
+  height: 28px;
+}
+
+/* PRICE */
+.price {
+  width: 90px;
+  text-align: right;
+  font-weight: 500;
+}
+
+/* COUPON */
+.coupon input {
+  width: 100%;
+  margin: 12px 0;
+  padding: 8px;
+  border: 1px solid #e5e0d8;
+}
+
+/* CHECKOUT */
+.checkout-btn {
+  background: #f57c00;
+  color: #fff;
+  font-weight: 500;
+}
+
+.checkout-btn:hover {
+  background: #e06f00;
+}
+
+/* FOOTER */
+.cart-footer {
+  background:  #9caf5f;
+  color: #fff;
+  padding: 15px 0;
+}
